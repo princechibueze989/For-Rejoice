@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="A little something beautiful, made to celebrate you.">
+  <title>A Day Worth Celebrating</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#celebration">Skip to celebration</a>
+
+  <header class="opening" id="top">
+    <div class="opening-grain" aria-hidden="true"></div>
+    <div class="opening-orbit opening-orbit--one" aria-hidden="true"></div>
+    <div class="opening-orbit opening-orbit--two" aria-hidden="true"></div>
+    <div class="opening-particles" data-particles="opening" aria-hidden="true"></div>
+    <div class="opening-content">
+      <p class="eyebrow opening-eyebrow">A special day for someone special</p>
+      <span class="opening-rule" aria-hidden="true"><i></i></span>
+      <h1 class="opening-title" id="birthday-title">
+        <span class="title-line">Happy birthday,</span>
+        <span class="title-name" data-name-letters></span>
+      </h1>
+      <p class="opening-subtitle">Today, the world celebrates someone truly extraordinary.</p>
+    </div>
+    <div class="opening-footer" aria-hidden="true">
+      <span>A moment, made just for you</span>
+      <span class="footer-line"></span>
+      <span>01 — 06</span>
+    </div>
+    <span class="corner-mark corner-mark--top" aria-hidden="true">✳</span>
+    <span class="corner-mark corner-mark--bottom" aria-hidden="true">✳</span>
+  </header>
+
+  <main id="celebration">
+    <section class="celebration-now section-dark" aria-labelledby="celebration-date-title">
+      <div class="section-shell celebration-now-shell reveal">
+        <div class="date-plaque">
+          <span class="date-ornament" aria-hidden="true">✳</span>
+          <p class="eyebrow eyebrow--gold">A date to remember</p>
+          <h2 class="date-heading" id="celebration-date-title" aria-label="16th December">
+            <span class="date-day-wrap">
+              <span class="date-day" aria-hidden="true">16</span>
+              <sup class="date-ordinal" aria-hidden="true">th</sup>
+            </span>
+            <span class="date-month" aria-hidden="true">December</span>
+          </h2>
+          <span class="date-ornament date-ornament--bottom" aria-hidden="true">✳</span>
+        </div>
+        <p class="celebration-now-message">The celebration begins right now <span class="celebration-emoji" aria-hidden="true">🎉</span></p>
+      </div>
+    </section>
+
+    <section class="film-section section-dark" aria-labelledby="film-title">
+      <div class="film-decoration film-decoration--left" aria-hidden="true"></div>
+      <div class="section-shell film-layout reveal">
+        <div class="film-heading">
+          <p class="eyebrow eyebrow--gold">A keepsake, just for you</p>
+          <h2 class="section-heading" id="film-title">There’s something<br><em>special waiting</em><br>for you.</h2>
+          <p class="film-description">A little collection of love, laughter, and all the moments that make you unmistakably you.</p>
+          <button class="button button--outline" type="button" data-open-film>
+            <span class="play-small" aria-hidden="true">▶</span>
+            <span>Watch your surprise film</span>
+          </button>
+        </div>
+        <button class="film-preview" type="button" data-open-film aria-label="Play your surprise film">
+          <span class="preview-frame">
+            <span class="preview-arch" aria-hidden="true"></span>
+            <span class="preview-sun" aria-hidden="true"></span>
+            <span class="preview-horizon" aria-hidden="true"></span>
+            <span class="preview-spark preview-spark--one" aria-hidden="true">✳</span>
+            <span class="preview-spark preview-spark--two" aria-hidden="true">✳</span>
+            <span class="preview-center">
+              <span class="play-button" aria-hidden="true">▶</span>
+              <span class="preview-caption">A little film for you</span>
+            </span>
+            <span class="preview-corner preview-corner--tl" aria-hidden="true"></span>
+            <span class="preview-corner preview-corner--br" aria-hidden="true"></span>
+          </span>
+          <span class="preview-index" aria-hidden="true">A SURPRISE IN MOTION <span>✳</span> MADE WITH LOVE</span>
+        </button>
+      </div>
+      <div class="film-decoration film-decoration--right" aria-hidden="true"></div>
+    </section>
+
+    <section class="final-section section-dark" aria-labelledby="final-title">
+      <div class="final-particles" data-particles="final" aria-hidden="true"></div>
+      <div class="section-shell final-shell reveal">
+        <p class="eyebrow eyebrow--gold">Before you go</p>
+        <span class="final-star" aria-hidden="true">✳</span>
+        <h2 class="section-heading" id="final-title">One last<br><em>thing…</em></h2>
+        <p class="final-prompt">There’s one more wish with your name on it.</p>
+        <button class="button button--gold final-button" type="button" aria-expanded="false" aria-controls="final-reveal" data-reveal-final>
+          <span>Open your message</span>
+          <span class="button-arrow" aria-hidden="true">✳</span>
+        </button>
+        <div class="final-reveal" id="final-reveal" data-final-message hidden>
+          <article class="birthday-card">
+            <span class="birthday-card-mark" aria-hidden="true">✳</span>
+            <p class="birthday-card-label">A little birthday note</p>
+            <p class="final-wish" data-final-wish tabindex="-1"></p>
+            <span class="birthday-card-rule" aria-hidden="true"></span>
+            <p class="final-greeting">Happy birthday, <span data-name></span>.</p>
+          </article>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <a href="#top" class="footer-top">Back to the beginning ↑</a>
+        <span class="footer-signoff">Made with love, for <span data-name></span></span>
+      </footer>
+    </section>
+  </main>
+
+  <dialog class="film-dialog" aria-label="Your surprise film" data-film-dialog>
+    <div class="dialog-shell">
+      <div class="dialog-topline">
+        <span class="dialog-label">A little film, just for you</span>
+        <button class="dialog-close" type="button" aria-label="Close video" data-close-film><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="video-wrap">
+        <video class="surprise-video" controls playsinline preload="metadata" data-surprise-video>
+          <source src="videos/hehehe.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <p class="video-error" data-video-error role="status" hidden></p>
+      </div>
+      <p class="dialog-footnote">A birthday memory, made with love.</p>
+    </div>
+  </dialog>
+</body>
+</html>
